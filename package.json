@@ -1,0 +1,13 @@
+{
+  "name": "signal-mvp-backend",
+  "version": "2.0.0",
+  "description": "Backend API for the Signal MVP — fetches real Reddit + Hacker News results for a keyword. Zero dependencies.",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
